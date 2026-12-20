@@ -1,0 +1,15 @@
+<svg width="900" height="170" viewBox="0 0 900 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>.serif { font-family: Georgia, 'Times New Roman', serif; } .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }</style>
+  <rect x="8" y="0" width="884" height="170" fill="#0e1a14"/><line x1="8" y1="0" x2="8" y2="170" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.3"/><line x1="892" y1="0" x2="892" y2="170" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.3"/><line x1="8" y1="0.5" x2="892" y2="0.5" stroke="#34d399" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="48" y="34" class="mono" font-size="10" letter-spacing="2" fill="#6ee7b7">02  ·  MODEL SPECIFICATIONS (STORED VIA GIT LFS)</text>
+
+  <rect x="48" y="52" width="390" height="96" rx="14" fill="#13231b" stroke="#34d399" stroke-opacity="0.32"/>
+  <text x="70" y="80" class="serif" font-size="18" fill="#6ee7b7">Food Classifier (CV)</text>
+  <text x="70" y="104" class="sans" font-size="12.5" fill="#f8faf8">Architecture: ResNet-50 Transfer Learning</text>
+  <text x="70" y="126" class="mono" font-size="10.5" fill="#9ca3af">Input: 160×160 RGB  →  Output: 34 Classes</text>
+
+  <rect x="462" y="52" width="390" height="96" rx="14" fill="#13231b" stroke="#f59e0b" stroke-opacity="0.32"/>
+  <text x="484" y="80" class="serif" font-size="18" fill="#fcd34d">Sentiment Analyzer (NLP)</text>
+  <text x="484" y="104" class="sans" font-size="12.5" fill="#f8faf8">Architecture: Bi-LSTM Neural Network</text>
+  <text x="484" y="126" class="mono" font-size="10.5" fill="#9ca3af">Input: Review Text  →  Output: 3 Sentiments</text>
+</svg>
